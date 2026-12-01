@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+html {
+    /* Faz a página rolar suavemente ao clicar nos links do menu */
+    scroll-behavior: smooth; 
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- TIPOGRAFIA E LINKS --- */
+h1, h2, h3 {
+    color: #2c3e50;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* --- BOTÕES --- */
+.btn {
+    display: inline-block;
+    background: #007bff;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+.btn-secundario {
+    display: inline-block;
+    color: #007bff;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.btn-secundario:hover {
+    text-decoration: underline;
+}
+
+/* --- CABEÇALHO E MENU --- */
+header {
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #2c3e50;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #007bff;
+}
+
+/* --- ESTRUTURA DAS SEÇÕES --- */
+section {
+    padding: 100px 5% 60px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+/* --- SEÇÃO INICIAL (HERO) --- */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #6c757d;
+}
+
+/* --- SEÇÃO SOBRE MIM --- */
+.sobre-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    text-align: left;
+}
+
+.perfil-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #dee2e6; /* Cor caso a foto falhe */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* --- SEÇÃO DE PROJETOS --- */
+.grid-projetos {
+    display: grid;
+    /* Cria colunas automáticas que se ajustam à tela */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card-projeto {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-projeto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card-projeto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    background-color: #e9ecef;
+}
+
+/* --- RODAPÉ --- */
+footer {
+    background: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* --- RESPONSIVIDADE (Para Celulares) --- */
+@media (max-width: 768px) {
+    .sobre-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .nav-links {
+        display: none; /* Em um projeto real, aqui entrará um menu 'hambúrguer' */
+    }
+    
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+}
+
+#jogo-velha{
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+#salvaja{
+    width: 250px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+#linkedin{
+    color: #0077b5;
+    font-weight: bold;
+    margin-left: 10px;
+}

@@ -1,121 +1,77 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="index.css">
-    <title>Elder Alves</title>
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav>
-        <ul>
-            <li>
-                <a href="#sobre">
-                    Sobre Mim
-                </a>
-            </li>
-            <li>
-                <a href="#projetos">
-                    Projetos
-                </a>
-            </li>
-            <li>
-                <a href="#contato">
-                    Contato
-                </a>
-            </li>
-        </ul>
-    </nav>
-
     <header>
-        <div class="center">
-            <img src="Elder.jpg"></img> 
-        </div>
-        <h1>
-            Elder Alves
-        </h1>
-        <h2 id="sobre">
-            Developer
-        </h2>
+        <nav>
+            <div class="logo">&lt;Elder Breno Teixeira Alves/&gt;</div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <section>
-        <div id="sobre">
-            <h3>Sobre Mim</h3>
-            <p class="line">
-                Sou estudante de Engenharia de Software e tenho interesse em 
-                desenvolvimento de sistemas e tecnologia. Atualmente estou 
-                estudando programação e desenvolvimento web, com foco em HTML, 
-                CSS, JavaScript e Java. <br>
-                Gosto de aprender na prática criando projetos e 
-                organizando meus estudos no GitHub. Meu objetivo é 
-                evoluir como desenvolvedor e conquistar minha primeira 
-                oportunidade na área de tecnologia. <hr>
-            </p>
-        </div>
-        <div id="formacao">
-            <h3>Formação</h3>
-            <p>
-                Engenharia de Software <br>
-            </p>
-            <p>
-                Universidade Católica do Salvador <br>
-            </p>
-            <p>
-                2025 - Atual <hr>
-            </p>
-        </div>
-        <div id="tecnologias">
-            <h3>Tecnologias</h3>
-            <p>
-               | Java | HTML |
-                CSS | JavaScript | Git | 
-                GitHub | Lógica de Programação |
-                Metodologias Ágeis | <hr>
-            </p>
-        </div>
-        <div id="projetos">
-            <h3>Projetos</h3>
-            <p>
-                <p>Estudos e Exercícios em Java <br></p>
-                Repositório dedicado aos meus projetos 
-                práticos e resolução de algoritmos utilizando Java. 
-                O foco principal é a consolidação de 
-                Lógica de Programação
-            </p>
-            <p>
-                Tecnologias: | Java | Lógica de Programação | Git |
-            </p>
-            <p id="repositorio">
-                <a href="https://github.com/BrenoxAlvs/Conceitos-Basicos-de-Java" target="_blank" rel="noopener noreferrer">
-                    Clique aqui para ver. <hr>
-                </a>
-            </p>
-        </div>
-        <div id="contato">
-            <h3>Contato</h3>
-            <p>
-                E-mail: brenoxdev@gmail.com <hr>
-            </p>
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Olá, eu sou Breno Alves</h1>
+            <p>Estudante de Engenharia de Software</p>
+            <a href="#projetos" class="btn">Ver meus trabalhos</a>
         </div>
     </section>
 
-    <footer>
-    <a href="https://github.com/BrenoxAlvs" target="_blank" rel="noopener noreferrer">
-        <img src="github.svg"></img>
-        <p>
-            GitHub
-        </p>
-    </a>
-    <a href="https://www.linkedin.com/in/elder-breno-teixeira-alves-103492380/" target="_blank" rel="noopener noreferrer">
-        <img src="linkedin.svg"></img>
-        <p>
-            Linkedin
-        </p>
-    </a>
-    </footer>
-    
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+        <div class="sobre-container">
+            <img src="./image/Elder.jpg" alt="Minha foto de perfil" class="perfil-img">
+            <div class="sobre-texto">
+                <p>Sou estudante de Engenharia de Software e tenho interesse em desenvolvimento Back-end. Atualmente, estou aprofundando meus conhecimentos em Java,
+                Programação Orientada a Objetos (POO), Banco de Dados e SQL, com foco no desenvolvimento de sistemas.</p>
+                <p>Gosto de aprender na prática criando projetos e organizando meus estudos no GitHub. Meu objetivo é evoluir como desenvolvedor e conquistar minha primeira oportunidade na área de tecnologia.</p>
+            </div>
+        </div>
+    </section>
 
+    <section id="projetos">
+        <h2>Meus Projetos</h2>
+        <div class="grid-projetos">
+            
+            <div class="card-projeto">
+                <img id="jogo-velha" src="./image/jogodavelha.png" alt="Imagem do Projeto 1">
+                <h3>Jogo da Velha em Java</h3>
+                <p>Projeto acadêmico desenvolvido em equipe utilizando Java e interface gráfica. 
+                    O sistema possui controle de partidas, validação de jogadas, 
+                    detecção automática de vitória e empate, além de sistema de pontuação.</p>
+                <a href="https://github.com/BrenoxAlvs/jogo-da-velha-java" class="btn-secundario">Acessar projeto</a>
+            </div>
+
+            <div class="card-projeto">
+                <img id="salvaja" src="./image/salvaja.png" alt="Imagem do Projeto 2">
+                <h3>SalvaJá – Plataforma de Certificados e Eventos</h3>
+                <p>Projeto acadêmico desenvolvido em equipe. Plataforma para gerenciamento de certificados e eventos, 
+                    com foco em otimizar o processo de emissão e validação de documentos.</p>
+                <a href="https://github.com/BrenoxAlvs/gerador-certificados-salvaja" class="btn-secundario">Acessar projeto</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Vamos conversar?</h2>
+        <p>Estou aberto a novas oportunidades e parcerias.</p>
+        <a href="mailto:brenoxdev@gmail.com" class="btn">Me mande um E-mail</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Elder B T Alves. Todos os direitos reservados.</p> 
+        <p>Desenvolvido por Elder Breno Teixeira Alves</p>
+        <a id="linkedin" href="https://www.linkedin.com/in/elder-breno-teixeira-alves-103492380/" target="_blank">Meu LinkedIn</a>    
+    </footer>
 </body>
 </html>
